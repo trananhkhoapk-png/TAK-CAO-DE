@@ -1,0 +1,32 @@
+{
+  "apps": {
+    "TAK-WEB-TO-QUESTION-BANK": {
+      "version": "1.2.0",
+      "url": "https://github.com/trananhkhoapk-png/TAK-CAO-DE/releases/download/v1.2.0/TAK-WEB-TO-QUESTION-BANK.exe",
+      "sha256": "fd8bf9501b48e05c25d34cc31a3db7541aac5812ef848601abfb2704464a0fea",
+      "size": 29004135,
+      "notes": "Bản 1.2.0: chuẩn Neopentan cũ, 1 file Word chung đề+giải+hỏi-đáp, hình tăng rõ nét giữ watermark."
+    },
+    "TAK-HSG-HOA-QUOC-GIA": {
+      "version": "1.2.0",
+      "url": "https://github.com/trananhkhoapk-png/TAK-CAO-DE/releases/download/v1.2.0/TAK-HSG-HOA-QUOC-GIA.exe",
+      "sha256": "8262783efb4b3528e50a0126ec6645abb085a4047d8e7e2ee2f35c696346cf78",
+      "size": 37858770,
+      "notes": "Bản 1.2.0: chuẩn Neopentan cũ, 1 file Word chung đề+giải+hỏi-đáp, hình tăng rõ nét giữ watermark."
+    },
+    "TAK-DGNL-HOA": {
+      "version": "1.2.0",
+      "url": "https://github.com/trananhkhoapk-png/TAK-CAO-DE/releases/download/v1.2.0/TAK-DGNL-HOA.exe",
+      "sha256": "4d7f1ab2e181829014b812d51c5d21a97aa1fb47cff1b4a4e8457cf4a539f57f",
+      "size": 37766883,
+      "notes": "Bản 1.2.0: chuẩn Neopentan cũ, 1 file Word chung đề+giải+hỏi-đáp, hình tăng rõ nét giữ watermark."
+    },
+    "TAK-DGNL-VAN": {
+      "version": "1.2.0",
+      "url": "https://github.com/trananhkhoapk-png/TAK-CAO-DE/releases/download/v1.2.0/TAK-DGNL-VAN.exe",
+      "sha256": "cc84eb0fb6ddf2074814d3376d85e3d030077d0f4f7262259539573c63853a54",
+      "size": 26979337,
+      "notes": "Bản 1.2.0: chuẩn Neopentan cũ, 1 file Word chung đề+giải+hỏi-đáp, hình tăng rõ nét giữ watermark."
+    }
+  }
+}
