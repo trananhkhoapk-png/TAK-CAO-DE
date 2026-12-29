@@ -27,6 +27,13 @@
       "sha256": "09e9df29ecb008b0accc316b81d6bdfbd4a1d27ce5a2b32769fa2ce8aa130a8c",
       "size": 27003490,
       "notes": "Ban 1.4.0 chuan Neopentan: 1 Word chung de+giai+hoi-dap anh ro, hen gio lech khoa chong chong, tu cap nhat."
+    },
+    "TAK-DOWNLOADER": {
+      "version": "2.0.0",
+      "url": "https://github.com/trananhkhoapk-png/TAK-CAO-DE/releases/download/v2.0.0/TAK-DOWNLOADER.exe",
+      "sha256": "6482856a960fec60dccf748e902285eed61267dc044f781fa2eb24d019ae106d",
+      "size": 29040195,
+      "notes": "Ban 2.0.0 chuan Neopentan: cao de cac mon lop 6-12 tu 2025, 1 Word chung, hen gio, tu cap nhat."
     }
   }
 }
